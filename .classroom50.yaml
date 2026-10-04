@@ -1,0 +1,7 @@
+schema: "classroom50/repo-config/v1"
+classroom: "ma2026"
+assignment: "project-idea"
+owner:
+  username: "BerceaMatei"
+  id: 183524257
+  accepted_at: "2026-10-04T13:15:58Z"
