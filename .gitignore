@@ -1,0 +1,86 @@
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# IDEs and Editors
+# ==========================================
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Visual Studio Code
+.vscode/
+
+# ==========================================
+# Android Native / Kotlin / Gradle
+# ==========================================
+# Gradle cache & wrapper artifacts
+.gradle/
+**/build/
+**/bin/
+
+# Local configuration
+local.properties
+
+# Log files
+*.log
+
+# Keystore files & credentials
+*.keystore
+*.jks
+google-services.json
+
+# Built packages & bundles
+*.apk
+*.aab
+*.ap_
+output.json
+
+# Profiler & memory dumps
+captures/
+*.hprof
+
+# Kotlin compilation artifacts
+*.class
+.kotlin/
+
+# ==========================================
+# Flutter & Dart
+# ==========================================
+# Dart & Pub tools
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Flutter build and cache
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# iOS specifics
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+
+# macOS / Windows / Linux Flutter desktop builds
+**/macos/Flutter/ephemeral/
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
