@@ -17,9 +17,10 @@ import java.time.format.DateTimeFormatter
 import java.util.Locale
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.lifecycle.MutableLiveData
 
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : AppCompatActivity() { private val _tasks = MutableLiveData<List<Task>>()
 
     private lateinit var binding: ActivityMainBinding
     private val viewModel: TaskViewModel by viewModels()
